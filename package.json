@@ -85,7 +85,7 @@
     "npm-run-all2": "^9.0.3",
     "prettier": "^3.7.3",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.56.1",
+    "typescript-eslint": "^8.75.0",
     "vite": "^8.0.16",
     "vitest": "^5.0.1"
   }
